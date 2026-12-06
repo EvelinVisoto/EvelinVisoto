@@ -22,7 +22,7 @@
   <a href="https://github.com/EvelinVisoto">
     <img src="https://img.shields.io/badge/GitHub-EvelinVisoto-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/evelin-visoto-fernandes/">
+  <a href="https://https://www.linkedin.com/in/evelinvisoto/">
     <img src="https://img.shields.io/badge/LinkedIn-Conecte--se-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
