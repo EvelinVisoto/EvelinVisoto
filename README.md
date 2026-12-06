@@ -102,15 +102,16 @@ Estou aberta a novas oportunidades, colaborações e conexões profissionais!
   <a href="mailto:evelin.visoto@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/evelin-visoto-fernandes/">
+  <a href="https://www.linkedin.com/in/evelin-visoto/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/evelinvisoto/">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
-  <a href="https://github.com/EvelinVisoto/EvelinVisoto/blob/main/CV_EVELIN%20VISOTO_TI_012026.pdf">
-    <img src="https://img.shields.io/badge/Currículo-8B5CF6?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+  <a href="https://github.com/EvelinVisoto" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+
 </p>
 
 ---
